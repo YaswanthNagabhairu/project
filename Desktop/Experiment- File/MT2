@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            text-align: center;
+        }
+
+        h2 {
+            color: #222;
+            margin-bottom: 12px;
+        }
+
+        .intro {
+            color: #777;
+            font-size: 13px;
+            margin-bottom: 30px;
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .food-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            text-align: left;
+            padding-bottom: 15px;
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .food-info {
+            padding: 15px;
+        }
+
+        .food-title {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        h3 {
+            color: #333;
+            font-size: 17px;
+        }
+
+        .price {
+            color: #d18b25;
+            font-weight: bold;
+        }
+
+        .category {
+            color: #888;
+            font-size: 12px;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            color: #666;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        .bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 15px;
+        }
+
+        .rating {
+            color: #d69b35;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #d18b25;
+            color: white;
+            border: none;
+            padding: 9px 15px;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #a96813;
+        }
+
+        @media (max-width: 768px) {
+            .menu {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .menu {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Explore Some Of Our Favorite Dishes</h2>
+
+    <p class="intro">
+        At Bliss, our menu isn't just a list – it's a passport to a world of taste.
+        Elevate your dining experience by exploring a diverse selection of dishes.
+    </p>
+
+    <div class="menu">
+
+        <!-- Food Item 1 -->
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600"
+                 alt="Lamb Chop">
+
+            <div class="food-info">
+                <div class="food-title">
+                    <h3>Lamb Chop</h3>
+                    <span class="price">$19.99</span>
+                </div>
+                <p class="category">Served with fries and salad</p>
+                <p class="description">
+                    Delicious lamb chops seasoned with herbs and spices,
+                    served with fresh vegetables.
+                </p>
+                <div class="bottom">
+                    <span class="rating">★★★★★</span>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Food Item 2 -->
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600"
+                 alt="Caesar Salad">
+
+            <div class="food-info">
+                <div class="food-title">
+                    <h3>Caesar Salad</h3>
+                    <span class="price">$14.99</span>
+                </div>
+                <p class="category">Served with fresh salad</p>
+                <p class="description">
+                    Fresh lettuce, cheese, tomatoes and delicious
+                    dressing prepared with fresh ingredients.
+                </p>
+                <div class="bottom">
+                    <span class="rating">★★★★★</span>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Food Item 3 -->
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=600"
+                 alt="Pizza Quattro Stagioni">
+
+            <div class="food-info">
+                <div class="food-title">
+                    <h3>Pizza Quattro Stagioni</h3>
+                    <span class="price">$18.99</span>
+                </div>
+                <p class="category">Italian food</p>
+                <p class="description">
+                    Traditional Italian pizza topped with cheese,
+                    olives, vegetables and fresh toppings.
+                </p>
+                <div class="bottom">
+                    <span class="rating">★★★★★</span>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Food Item 4 -->
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
+                 alt="Classic Cheeseburger">
+
+            <div class="food-info">
+                <div class="food-title">
+                    <h3>Classic Cheeseburger</h3>
+                    <span class="price">$15.99</span>
+                </div>
+                <p class="category">Served with fries</p>
+                <p class="description">
+                    Juicy burger with melted cheese, fresh lettuce,
+                    tomatoes and special sauce.
+                </p>
+                <div class="bottom">
+                    <span class="rating">★★★★★</span>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Food Item 5 -->
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600"
+                 alt="Spaghetti Carbonara">
+
+            <div class="food-info">
+                <div class="food-title">
+                    <h3>Spaghetti Carbonara</h3>
+                    <span class="price">$17.99</span>
+                </div>
+                <p class="category">Served with drink</p>
+                <p class="description">
+                    Creamy Italian pasta prepared with cheese,
+                    herbs and delicious traditional sauce.
+                </p>
+                <div class="bottom">
+                    <span class="rating">★★★★★</span>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Food Item 6 -->
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600"
+                 alt="Gyros Plate">
+
+            <div class="food-info">
+                <div class="food-title">
+                    <h3>Gyros Plate</h3>
+                    <span class="price">$19.99</span>
+                </div>
+                <p class="category">Served with fries and salad</p>
+                <p class="description">
+                    Delicious Greek-style food served with fresh
+                    vegetables and special dressing.
+                </p>
+                <div class="bottom">
+                    <span class="rating">★★★★★</span>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
